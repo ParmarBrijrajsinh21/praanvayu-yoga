@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "217567820371",
+    "project_id": "fbdb-501ba",
+    "storage_bucket": "fbdb-501ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217567820371:android:b3d5de4b0a8a0bf3af64a6",
+        "android_client_info": {
+          "package_name": "com.example.fbdb"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "217567820371-99n8k9nejmhc6oah3rcao0rteemfc3dv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH6U3Mrlea_a9qA6arxBZRn3MLumAxSuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "217567820371-99n8k9nejmhc6oah3rcao0rteemfc3dv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "217567820371-on7i22pli4ivd9m7j9srkf851soqvsvg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fbdb"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217567820371:android:36076171277bbd23af64a6",
+        "android_client_info": {
+          "package_name": "com.example.praanvayu_yoga"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "217567820371-99n8k9nejmhc6oah3rcao0rteemfc3dv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH6U3Mrlea_a9qA6arxBZRn3MLumAxSuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "217567820371-99n8k9nejmhc6oah3rcao0rteemfc3dv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "217567820371-on7i22pli4ivd9m7j9srkf851soqvsvg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fbdb"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
