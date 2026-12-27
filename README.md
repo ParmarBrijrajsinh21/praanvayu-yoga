@@ -1,17 +1,49 @@
-# praanvayu_yoga
+Praanvayu Yoga Studio
 
-A new Flutter project.
+A Flutter-based Yoga Studio application for browsing yoga classes, booking sessions, and managing bookings.
 
-## Getting Started
+Live Application
 
-This project is a starting point for a Flutter application.
+https://parmarbrijrajsinh21.github.io/praanvayu-yoga/
 
-A few resources to get you started if this is your first Flutter project:
+GitHub Repository
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+https://github.com/ParmarBrijrajsinh21/praanvayu-yoga
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Screenshots
+
+See the "screenshots/" folder for application screenshots.
+
+Features
+
+- User registration and login
+- Yoga class catalogue
+- Online class booking
+- My Bookings
+- User profile
+
+Project Structure
+
+- "lib/" – Flutter application source code
+- "planning/" – Screen sketches, Bloc states and architecture
+- "screenshots/" – Application screenshots
+- "docs/" – GitHub Pages deployment files
+
+Run the Project
+
+Install Flutter and run:
+
+flutter pub get
+flutter run
+
+For production:
+
+flutter run --dart-define=APP_ENV=prod
+
+Release APK
+
+[Add GitHub Release APK link here when published]
+
+Version
+
+1.0.0+1
