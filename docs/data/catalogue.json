@@ -1,0 +1,52 @@
+{
+  "classes": [
+    {
+      "id": "1",
+      "name": "Hatha Yoga",
+      "day": "Monday",
+      "time": "06:00 AM",
+      "fee": 500,
+      "mats": 10
+    },
+    {
+      "id": "2",
+      "name": "Vinyasa Yoga",
+      "day": "Tuesday",
+      "time": "07:00 AM",
+      "fee": 600,
+      "mats": 8
+    },
+    {
+      "id": "3",
+      "name": "Power Yoga",
+      "day": "Wednesday",
+      "time": "08:00 AM",
+      "fee": 700,
+      "mats": 12
+    },
+    {
+      "id": "4",
+      "name": "Meditation",
+      "day": "Thursday",
+      "time": "06:30 AM",
+      "fee": 400,
+      "mats": 15
+    },
+    {
+      "id": "5",
+      "name": "Pranayama",
+      "day": "Friday",
+      "time": "07:30 AM",
+      "fee": 450,
+      "mats": 10
+    },
+    {
+      "id": "6",
+      "name": "Ashtanga Yoga",
+      "day": "Saturday",
+      "time": "09:00 AM",
+      "fee": 800,
+      "mats": 6
+    }
+  ]
+}
